@@ -1,3 +1,6 @@
 <resources>
-    <string name="app_name">Asesmen2</string>
+    <string name="app_name">Jadwal Kuliah</string>
+    <string name="empty_state">Belum ada jadwal kuliah.</string>
+    <string name="list">Tampilan list</string>
+    <string name="grid">Tampilan grid</string>
 </resources>
